@@ -1,4 +1,7 @@
-**[Sharing Settings App](https://eyeseetea.github.io/sharing-settings-app)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for bulk modification of sharing settings for DHIS2.
+**[Sharing Settings App](https://eyeseetea.github.io/sharing-settings-app)** is a DHIS2 Web Application part of [EyeSeeTea's DHIS2 Suite](https://eyeseetea.com/dhis2-apps/) for bulk modification of sharing settings for DHIS2.  
+  
+  
+![sharing_settings_demo](https://github.com/EyeSeeTea/sharing-settings-app/assets/108925044/092f990d-c89c-4ea5-bf72-00c985afc98e)
 
 # Installation
 
@@ -7,8 +10,25 @@ Sharing Settings can be installed on any existing DHIS2 instance. It is installe
 Once the upload finishes, you will be able to access the Bulk Load app from the applications menu, which can be found in the search bar.
 
 
-# Installing updates
+## Installing updates
 
 To update your Bulk Load application, please visit the "App Management" app on your DHIS2 instance and upload the latest file from the releases page on GitHub.
 
 You can check if the application you have installed on your instance is up to date by comparing the version number. For example, 3.3.1 is newer than 3.0.0, and 3.1.0 is newer than 2.0.1. (Numbers are incremental and denote a majorversion.minorversion.patch versioning)
+
+# General Aspects
+
+## Developed by
+
+[EyeSeeTea](https://eyeseetea.com/) (EST) is a Spanish technological consulting company. EST's main mission is to make technology useful for human development through science and non-profit organizations. The EST staff is composed of engineers and computer scientists with a wide array of experience in biological science, telecommunications and cooperation for development.
+Supported by
+
+This application has been co-funded by WHO to support countries in strengthening the collection and use of health data by using DHIS2.
+
+The WHO Integrated Data Platform (WIDP), where several WHO departments and units share a dedicated hosting and maintenance provided by EyeSeeTea, back some specific new features. The Long Term Agreement EyeSeeTea holds with WHO for this maintenance includes the maintenance of this application, ensuring that this application will always work at least with the last version of WIDP.
+
+You can also [support our work through a one-time contribution or becoming a regular github sponsor](https://github.com/sponsors/EyeSeeTea).
+DHIS2 Versions
+
+This application has been specifically developed for DHIS2 versions 2.35-2.40.
+
