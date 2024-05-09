@@ -21,7 +21,8 @@ You can check if the application you have installed on your instance is up to da
 ## Developed by
 
 [EyeSeeTea](https://eyeseetea.com/) (EST) is a Spanish technological consulting company. EST's main mission is to make technology useful for human development through science and non-profit organizations. The EST staff is composed of engineers and computer scientists with a wide array of experience in biological science, telecommunications and cooperation for development.
-Supported by
+
+## Supported by
 
 This application has been co-funded by WHO to support countries in strengthening the collection and use of health data by using DHIS2.
 
