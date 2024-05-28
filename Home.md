@@ -5,7 +5,11 @@
 
 # Installation
 
-Sharing Settings can be installed on any existing DHIS2 instance. It is installed using the built-in App Manager. You can download it from the [DHIS2 App Hub](https://apps.dhis2.org/user/app/4045330c-5e97-4abb-ae0a-84d14d1a39b5). Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
+Sharing Settings can be installed on any existing DHIS2 instance. You can easily install it through the App Hub on the built-in App Manager. Just search for "sharing settings" and click install. 
+
+![install_sharing](https://github.com/EyeSeeTea/sharing-settings-app/assets/108925044/f5c4cb40-376f-4ef0-bb03-f7f2f5a290f3)
+
+You can also download it from the [DHIS2 App Hub](https://apps.dhis2.org/user/app/4045330c-5e97-4abb-ae0a-84d14d1a39b5). Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
 
 Once the upload finishes, you will be able to access the Sharing Settings app from the applications menu, which can be found in the search bar.
 
